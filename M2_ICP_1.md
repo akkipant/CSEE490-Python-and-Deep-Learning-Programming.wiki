@@ -58,6 +58,6 @@ Here are the list of Questions:
 ![](https://github.com/akkipant/CSEE490-Python-and-Deep-Learning-Programming/blob/master/M2_ICP_1/Documentation/Q3_Output.png?raw=true)
 
 # Conclusion
-We found how to implement different thing in machine learning and find insights from data. By preforming all the tasks we got a better understanding of all the concepts that are explained in the class to us.
+We found how to define model in python using keras and how to train it.
 
-## [Youtube Link](https://www.youtube.com/watch?v=QsLp6MMWF0A&list=PLYWbhd6AQk8E0tICz2d6R4LBBmIPGfWnU)
+## [Youtube Link](https://youtu.be/45Rzm4UHxq8)

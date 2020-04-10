@@ -103,4 +103,4 @@ This is the for training of non-scaled images.
 # Conclusion
 We found how to load model from keras, process it and then train a model on it.
 
-## [Youtube Link](https://youtu.be/ykAoyL7cqgY)
+## [Youtube Link](https://youtu.be/1d4-VHUN-tk)

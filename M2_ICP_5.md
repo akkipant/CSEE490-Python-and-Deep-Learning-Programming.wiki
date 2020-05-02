@@ -20,11 +20,8 @@ Here is the list of Questions:
 
 ## Question 2
 
-### Code
-![](https://github.com/akkipant/CSEE490-Python-and-Deep-Learning-Programming/blob/master/M2_ICP_5/Documentation/Q2_Code.png?raw=true)
-
 ### Output
-![](https://github.com/akkipant/CSEE490-Python-and-Deep-Learning-Programming/blob/master/M2_ICP_5/Documentation/Q2_Output.png?raw=true)
+![](https://github.com/akkipant/CSEE490-Python-and-Deep-Learning-Programming/blob/master/M2_ICP_5/Documentation/Q2_Code.png?raw=true)
 
 ## Question 3
 
